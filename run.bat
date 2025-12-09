@@ -7,7 +7,10 @@ echo   Car Damage Estimation System
 echo ========================================
 echo.
 
-REM Check if Python is installed
+REM Run with Python 3.12 (compatible version)
+py -3.12 app.py
+PAUSE
+EXIT /B %ERRORLEVEL%
 python --version > nul 2>&1
 if errorlevel 1 (
     echo ERROR: Python is not installed or not in PATH

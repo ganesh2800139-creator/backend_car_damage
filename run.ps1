@@ -6,18 +6,11 @@ Write-Host "   Car Damage Estimation System" -ForegroundColor Cyan
 Write-Host "========================================" -ForegroundColor Cyan
 Write-Host ""
 
-# Check if Python is installed
-try {
-    $pythonVersion = python --version 2>&1
-    Write-Host "[OK] Python is installed: $pythonVersion" -ForegroundColor Green
-} catch {
-    Write-Host "[ERROR] Python is not installed or not in PATH" -ForegroundColor Red
-    Write-Host "Please install Python 3.9 or higher" -ForegroundColor Red
-    Read-Host "Press Enter to exit"
-    exit 1
-}
+# Run with Python 3.12 (compatible version)
+Write-Host "Starting app with Python 3.12..." -ForegroundColor Green
+py -3.12 app.py
 
-Write-Host ""
+Read-Host "Press Enter to exit"
 
 # Check if requirements are installed
 Write-Host "Checking dependencies..." -ForegroundColor Yellow
